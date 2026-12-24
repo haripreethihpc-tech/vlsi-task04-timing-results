@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+V01,"Normal input (reset=0,enable=1,a=1,b=1)",1,1,PASS,Simulator log: 'V01 normal: expected=1 observed=1 PASS' (simulation-evidence.jpg)
+V02,Missing input (input_b = x),x,x,PASS,Simulator log: 'V02 missing input_b: expected=x observed=x PASS' (simulation-evidence.jpg)
+V03,"Constraint violation (input_a=2, must be 0 or 1)",rejected,rejected,PASS,Simulator log: 'V03 constraint violation: input_a=2 rejected (must be 0 or 1) PASS' (simulation-evidence.jpg)
